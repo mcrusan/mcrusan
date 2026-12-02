@@ -4,16 +4,17 @@ File:        README.md
 Description: Official GitHub Profile README for Marc F. Crusan — Founder & Chief Systems Architect of Crusan & Co. and Creator of AxisOS™.
 Author:      Marc F. Crusan (MFC) / Crusan & Co. w/ PP & AGY (AXEL)
 Date:        2026111502
-Version:     v2.1.1-Silicon
+Version:     v2.2.0-Silicon
 ------------------------------------------------------------------------------
 -->
+<!-- 2026120101 (MFC/AGY) Expanded Published Books & Availability section to list every live AxisOS™ print edition (Vols 1-5, 12, Command Ref, Coloring Book), all 6 Build IT books, Half-Pint Firefox Add-on, GZ Monthly comics, and owned storefronts. -->
 <!-- 2026111502 (MFC/AGY) Restored hidden comment header block so GitHub Markdown renders cleanly without H1 header lines. -->
 <!-- 2026111501 (MFC/AGY) Calibrated shipping vs. planned availability and added GitHub Sponsors link. -->
 <!-- 2026110901 (MFC/PP/AGY) Upgraded GitHub Profile README to Crusan & Co. / AxisOS™ v2.0.0-Silicon standard. -->
 
 # Marc F. Crusan (`@mcrusan`)
 ### **Founder & Chief Systems Architect — Crusan & Co. // Creator of [AxisOS™](https://axisos.pro)**
-> **30+ yrs exp. ([see Bio](./BIO.md)) | Former U.S. Army Infantry SSG (`11B3G`). Founder, Crusan & Co. — building AxisOS™, a distributed micro-enterprise solution. Updated: `20261115`**
+> **30+ yrs exp. ([see Bio](./BIO.md)) | Former U.S. Army Infantry SSG (`11B3G`). Founder, Crusan and Company (Crusan & Co.) — building AxisOS™, a distributed micro-enterprise solution. Updated: `20261201`**
 
 [![AxisOS™: HONEST • AUDITABLE • OWNED](https://img.shields.io/badge/AxisOS%E2%84%A2-HONEST%20%E2%80%A2%20AUDITABLE%20%E2%80%A2%20OWNED-brightgreen.svg)](https://axisos.pro)
 [![Architecture: Freestanding C99 & Bare-Metal Silicon](https://img.shields.io/badge/Stack-Freestanding%20C99%20%E2%80%A2%20ARM64%20%E2%80%A2%20RP2350-blue.svg)](https://axisos.pro)
@@ -53,10 +54,35 @@ Our flagship platform is **[AxisOS™](https://axisos.pro)**—a deterministic, 
 
 ---
 
-## 📚 *The Pocket Professor's Guide to AxisOS™* & Availability
+## 📚 *The Pocket Professor's Guide to AxisOS™*, *Build IT* Series & Availability
 
-- **Shipping Today:** ***[Volume-1: The RAID-5 Shelf](https://www.amazon.com/dp/B0H7LX9MNZ)*** (Edition 2.a Print & Kindle on Amazon), official [Amazon Storefront](https://www.amazon.com/s?ie=UTF8&marketplaceID=ATVPDKIKX0DER&me=AT6K1HDFRVNU3) studio goods, [Printify apparel](https://axisos.printify.me/), and our public open-source tools above.
-- **Planned / In Preparation:** Companion reference volumes (*Command Reference Manual* and *The Complete Works*), commercial print comic & children's STEM editions, and commercial AxisOS™ hardware kits (custom prototype bench builds evaluated selectively by direct inquiry at `marc@crusan.net`).
+Browse the complete catalog on **[axisos.pro/store](https://axisos.pro/store/)** or the **[Amazon Author Page (`amazon.com/author/crusan`)](https://www.amazon.com/author/crusan)**:
+
+### Published *AxisOS™* Print Editions (Shipping on Amazon)
+| Edition | Focus | Amazon Link |
+| :--- | :--- | :--- |
+| ***AxisOS™ Volume 1: The RAID-5 Shelf Guide (Edition 2.a)*** | Two-track RAID-5 shelf guide, DDR4 RAM-boot & `svc #0` syscalls | [`B0H7LX9MNZ`](https://www.amazon.com/dp/B0H7LX9MNZ) |
+| ***AxisOS™ Volume 2: Core Architecture*** | Freestanding C99 substrate, bare-metal AArch64 boot & RAMGAK | [`B0HRTDBQ72`](https://www.amazon.com/dp/B0HRTDBQ72) |
+| ***AxisOS™ Volume 3: The Defensive Orchestrator*** | 360° Green/Yellow/Red Omnidirectional Zones & Kill Switch containment | [`B0HSN9ZXFF`](https://www.amazon.com/dp/B0HSN9ZXFF) |
+| ***AxisOS™ Volume 4: The Micro-Enterprise Kit*** | Self-owned local-first micro-enterprise nodes & zero-subscription LANs | [`B0HSLDD412`](https://www.amazon.com/dp/B0HSLDD412) |
+| ***AxisOS™ Volume 5: The Storage Pipeline*** | Multi-bay RAID-5 arrays, NFSv4 vaults & power-pull-safe checkpoints | [`B0HSL4RKYY`](https://www.amazon.com/dp/B0HSL4RKYY) |
+| ***AxisOS™ Volume 12: The Complete Works*** | Multi-volume flagship compendium of the Sovereign Computing Series | [`B0HS72WS3P`](https://www.amazon.com/dp/B0HS72WS3P) |
+| ***AxisOS™ Command, AI & Man-Page Reference Manual*** | Operator's desk reference for freestanding `svc #0` tools & `Sov-7½` daemons | [`B0HQFYMR1H`](https://www.amazon.com/dp/B0HQFYMR1H) |
+| ***AxisOS™ Official Coloring & Activity Book (8.5" × 11")*** | Family STEM coloring & puzzle edition featuring PP, Sprite & Cookie | [`B0HPZB1QV5`](https://www.amazon.com/dp/B0HPZB1QV5) |
+
+### *The Build IT 6-Book Series* (*"Don't Rent IT — Build IT."*)
+Backed by verified C99 source bundles at **[axisos.pro/build-it](https://axisos.pro/build-it/)**:
+1. **Book 1:** *Legacy Games in C*
+2. **Book 2:** *Screen Savers in C*
+3. **Book 3:** *A Chat Server in C*
+4. **Book 4:** *Build FreshStart*
+5. **Book 5:** *Birth of an AI* — featuring **Half-Pint (`22 KB` Pure C99)** & the live **[Mozilla-Signed Firefox Add-on](https://addons.mozilla.org/addon/axisos-half-pint-companion/)**
+6. **Book 6 (Capstone):** *Build Your Own OS*
+
+### Direct Storefronts, Comics & Support
+- **Direct Official Store:** **[axisos.pro/store](https://axisos.pro/store/)** · **Comics (`GZ Monthly` Vol. 1 — 12 Issues):** **[axisos.pro/comic](https://axisos.pro/comic/)**
+- **Printify Merch Studios (Direct Drop-Ship):** **[AxisOS™ Printify](https://axisos.printify.me/)** · **[Crusan & Co. Printify](https://crusan.printify.me/)**
+- **Hardware Bench & Prototypes:** **[axisos.pro/kits](https://axisos.pro/kits/)** · **[Crusan & Co. on Tindie](https://www.tindie.com/stores/crusan/)** (custom bench builds by inquiry at `marc@crusan.net`)
 - **Support Open-Source R&D:** Sponsor ongoing C99 tooling and documentation via **[GitHub Sponsors (`@mcrusan`)](https://github.com/sponsors/mcrusan)**.
 
 ---

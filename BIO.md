@@ -4,9 +4,10 @@ File:        BIO.md
 Description: Professional Biography of Marc F. Crusan — Founder & Chief Systems Architect of Crusan & Co. and Creator of AxisOS™.
 Author:      Marc F. Crusan (MFC) / Crusan & Co. w/ PP & AGY (AXEL)
 Date:        2026111502
-Version:     v2.1.1-Silicon
+Version:     v2.2.0-Silicon
 ------------------------------------------------------------------------------
 -->
+<!-- 2026120101 (MFC/AGY) Updated Sovereign Seven-and-a-Half (Sov-7½) and complete published book series summary (AxisOS™ Volumes 1-5, 12, Command Ref, Coloring Book & Build IT 6-Book Series). -->
 <!-- 2026111502 (MFC/AGY) Restored hidden comment header block so GitHub Markdown renders cleanly without H1 header lines. -->
 <!-- 2026111501 (MFC/AGY) Calibrated flash-wear/power-loss phrasing and added GitHub Sponsors link. -->
 <!-- 2026110901 (MFC/PP/AGY) Upgraded BIO.md to canonical 5-Field SOP Header and first-person workbench voice. -->
@@ -30,7 +31,7 @@ My bench foundation spans low-level and enterprise stacks alike: freestanding C9
 ## Operational & Engineering Lineage
 
 - **Crusan & Co. — Founder & Chief Systems Architect (`AxisOS™`)**:
-  Architected the **AxisOS™** platform from first principles: a RAM-resident operating system architecture (unmounted runtime boot media to minimize flash wear and reduce power-loss corruption risk), freestanding C99 userland utilities, deterministic `RAMGAK` memory bracketing, the **Sovereign Seven (`Sov-7`)** local AI daemon fleet, and bare-metal firmware for Raspberry Pi and RP2350 / ESP32-S3 micro-nodes (`Cub`). Author of ***The Pocket Professor's Guide to AxisOS™*** technical book series (*Volume-1: The RAID-5 Shelf* shipping on Amazon; companion volumes in preparation).
+  Architected the **AxisOS™** platform from first principles: a RAM-resident operating system architecture (unmounted runtime boot media to minimize flash wear and reduce power-loss corruption risk), freestanding C99 userland utilities, deterministic `RAMGAK` memory bracketing, the **Sovereign Seven-and-a-Half (`Sov-7½`)** local AI daemon fleet (including the `22 KB` pure-C99 **Half-Pint** companion), and bare-metal firmware for Raspberry Pi and RP2350 / ESP32-S3 micro-nodes (`Cub`). Author of ***The Pocket Professor's Guide to AxisOS™*** technical book series (*Volumes 1–5*, *Volume 12: The Complete Works*, *Command, AI & Man-Page Reference Manual*, and *Official Coloring & Activity Book* live on Amazon) and ***The Build IT 6-Book Series*** (*"Don't Rent IT — Build IT."*).
 - **Legislative Affairs Agency (State of Alaska) — Network & Programming Operations Lead**:
   Led network and software engineering operations across three data centers, supervising both hardware technicians and application developers while maintaining uptime, security, and code quality across one of the most geographically dispersed government infrastructures in North America.
 - **Macro\*World Research (later Wachovia) — Senior Programmer/Analyst**:
