@@ -4,9 +4,10 @@ File:        README.md
 Description: Official GitHub Profile README for Marc F. Crusan — Founder & Chief Systems Architect of Crusan & Co. and Creator of AxisOS™.
 Author:      Marc F. Crusan (MFC) / Crusan & Co. w/ PP & AGY (AXEL)
 Date:        2026111502
-Version:     v2.4.0-Silicon
+Version:     v2.4.1-Silicon
 ------------------------------------------------------------------------------
 -->
+<!-- 202612222135 (MFC/AGY) Switched storefront link from retail.crusan.net (unbonded subdomain cert) to valid-SSL https://crusan.net/retail/ (HTTP/2 200, CN=crusan.net valid through Jun 2027). -->
 <!-- 202612221817 (MFC/AGY) Updated Published Books table to ALL 15 live Amazon KDP ASINs (Complete Volumes 1-12: added Vol. 8 B0HVZNLM49, Vol. 9 B0HVZY4NHS, Vol. 10 B0HX7Z18QR, Vol. 11 B0HX771L9N; corrected Vol. 3 B0HSP1ZXKX, Vol. 7 B0HTBD75TK, Coloring Book Ed. 2 B0HVR2VRXT) and updated Midnight Run to 20 live badges. -->
 <!-- 202612191946 (MFC/AGY) Refreshed Published Books & Availability section to all 11 live Amazon print editions (adding Vol. 6 B0HTD6T1PF, Vol. 7 B0HSP1ZXKX, The Young Builders Encyclopedia B0HVKMYQF3, and Coloring Book Ed. 2 Unified Cast), updated dateTS to %Y%m%d%H%M, and linked retail.crusan.net, real bench hardware (/kits/), and Arcade/Roblox. -->
 <!-- 2026120101 (MFC/AGY) Expanded Published Books & Availability section to list every live AxisOS™ print edition (Vols 1-5, 12, Command Ref, Coloring Book), all 6 Build IT books, Half-Pint Firefox Add-on, GZ Monthly comics, and owned storefronts. -->
@@ -89,7 +90,7 @@ Backed by verified C99 source bundles at **[axisos.pro/build-it](https://axisos.
 6. **Book 6 (Capstone):** *Build Your Own OS*
 
 ### Direct Storefronts, Bench Hardware, Comics, Arcade & Support
-- **Official Storefronts:** **[axisos.pro/store](https://axisos.pro/store/)** · **[retail.crusan.net](https://retail.crusan.net/)** · **Comics (`GZ Monthly` Vol. 1 — 12 Issues):** **[axisos.pro/comic](https://axisos.pro/comic/)**
+- **Official Storefronts:** **[axisos.pro/store](https://axisos.pro/store/)** · **[crusan.net/retail](https://crusan.net/retail/)** · **Comics (`GZ Monthly` Vol. 1 — 12 Issues):** **[axisos.pro/comic](https://axisos.pro/comic/)**
 - **Hardware Bench & First-Article Silicon:** **[axisos.pro/kits](https://axisos.pro/kits/)** (*Tri-Brain Deck Rev 1.2, Core-S3 MAX R1.0 & 3D-Printed Enclosure*) · **[Crusan and Company on Tindie](https://www.tindie.com/stores/crusan/)** (inquiries: `marc@crusan.net`)
 - **Sovereign Arcade & Roblox:** **[axisos.pro/arcade](https://axisos.pro/arcade/)** · **[Midnight Run (3D Arcade Racer — 20 live badges)](https://www.roblox.com/games/118297983952539)** & *Oregon Coast Cookie Tycoon!* (50 live badges)
 - **Printify Merch Studios (Direct Drop-Ship):** **[AxisOS™ Printify](https://axisos.printify.me/)** · **[Crusan and Company Printify](https://crusan.printify.me/)**
